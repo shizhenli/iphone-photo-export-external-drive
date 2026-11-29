@@ -29,9 +29,7 @@ Select one photo in Photos, tap Share, then Save to Files, and choose the extern
 
 ## Rollback and Recovery
 
-Before reformatting, copy any existing data from the drive to your computer. If you must reformat, use exFAT with a master boot record partition scheme. After reformatting, the **iphone export external drive exfat** process should proceed normally. If the error persists, the drive may have hardware issues.
-
-For personalized diagnosis,
+Before reformatting, copy any existing data from the drive to your computer and confirm the copy opens. Do not treat exFAT plus MBR as a universal default: Apple's external-storage requirements call for a supported file system and a single data partition, and the correct partition map depends on the drive and how it will be used. Use Disk Utility or the vendor's tool to erase only after verifying the backup, choose a supported format and partition scheme, and keep the drive connected to stable power during the export. After reformatting, retry the single-photo test before copying a large library. If the error persists, suspect the cable, adapter, power, or drive hardware. For personalized diagnosis, include the iPhone model/iOS version, drive format and partition scheme, adapter/power setup, and the exact error text in your request.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
 
