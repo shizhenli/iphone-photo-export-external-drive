@@ -1,7 +1,7 @@
 ---
 title: "iPhone Photo Transfer Stuck: When the Export Stalls Before Completion"
 description: "Troubleshoot an iPhone photo export that starts but stalls before completion when copying to an external drive. Step-by-step checks and a verification test."
-seo_title: "iPhone Photo Transfer Stuck: Fix Export Stalls to External Drive"
+seo_title: "iPhone Photo Transfer Stuck: When the Export Stalls Before Completion"
 seo_description: "Troubleshoot an iPhone photo export that starts but stalls before completion when copying to an external drive. Step-by-step checks and a verification test."
 keywords:
   - "iphone photo transfer stuck"

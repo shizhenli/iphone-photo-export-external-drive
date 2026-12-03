@@ -1,7 +1,7 @@
 ---
 title: "iPhone Export to External Drive: Fixing the ExFAT 'Not Writable' Error"
 description: "Stuck with an external drive that mounts but won't accept iPhone photo exports? Follow these checks to fix the ExFAT 'not writable' error and resume your export."
-seo_title: "iPhone Export External Drive ExFAT Not Writable: Fix"
+seo_title: "iPhone Export to External Drive: Fixing the ExFAT 'Not Writable' Error"
 seo_description: "Stuck with an external drive that mounts but won't accept iPhone photo exports? Follow these checks to fix the ExFAT 'not writable' error and resume your export."
 keywords:
   - "iphone export external drive exfat"

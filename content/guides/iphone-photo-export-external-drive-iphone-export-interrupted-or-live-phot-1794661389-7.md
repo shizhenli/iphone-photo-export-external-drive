@@ -1,7 +1,7 @@
 ---
 title: "Reconciling an Interrupted iPhone Photo Export with Missing Live Photos"
 description: "Fix an iPhone photo export that stalls before completion and leaves Live Photos missing on the external drive. Step-by-step checks, verification, and rollback."
-seo_title: "iPhone Export Interrupted or Live Photos Missing: How to Reconcile"
+seo_title: "Reconciling an Interrupted iPhone Photo Export with Missing Live Photos"
 seo_description: "Fix an iPhone photo export that stalls before completion and leaves Live Photos missing on the external drive. Step-by-step checks, verification, and rollback."
 keywords:
   - "iPhone Export Interrupted or Live Photos Missing: How to Reconcile"

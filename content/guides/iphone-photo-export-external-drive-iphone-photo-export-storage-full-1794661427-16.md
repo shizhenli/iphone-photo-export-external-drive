@@ -1,7 +1,7 @@
 ---
 title: "iPhone Photo Export Storage Full: Diagnose Before You Delete"
 description: "Export stops with a storage full error? Check destination and phone space, interpret exact results, run a small verification copy, and recover without losing originals."
-seo_title: "iPhone Photo Export Storage Full: Fix the Stop Safely"
+seo_title: "iPhone Photo Export Storage Full: Diagnose Before You Delete"
 seo_description: "Export stops with a storage full error? Check destination and phone space, interpret exact results, run a small verification copy, and recover without losing originals."
 keywords:
   - "iphone photo export storage full"

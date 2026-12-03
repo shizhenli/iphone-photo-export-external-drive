@@ -1,7 +1,7 @@
 ---
 title: "iPhone Photo Export Says Storage Full: Diagnose Before You Delete"
 description: "Export stops with a storage full error? Check destination free space, phone working space, and hidden temp files, then verify with a small batch before deleting anything."
-seo_title: "iPhone Photo Export Storage Full: Fix the Stop Safely"
+seo_title: "iPhone Photo Export Says Storage Full: Diagnose Before You Delete"
 seo_description: "Export stops with a storage full error? Check destination free space, phone working space, and hidden temp files, then verify with a small batch before deleting anything."
 keywords:
   - "iphone photo export storage full"

@@ -1,7 +1,7 @@
 ---
 title: "iPhone Photo Dates Changed After Export: Diagnose the Metadata Shift"
 description: "Troubleshoot why iPhone photo capture dates change after copying to an external drive, with checks, a verification test, and a rollback note."
-seo_title: "Fix iPhone Photo Dates Changed After Export to External Drive"
+seo_title: "iPhone Photo Dates Changed After Export: Diagnose the Metadata Shift"
 seo_description: "Troubleshoot why iPhone photo capture dates change after copying to an external drive, with checks, a verification test, and a rollback note."
 keywords:
   - "iphone photo dates changed after export"

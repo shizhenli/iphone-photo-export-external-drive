@@ -1,7 +1,7 @@
 ---
 title: "iPhone Photo Transfer Stuck Before Completion: Diagnose the Stall"
 description: "Troubleshoot an iPhone photo export that starts but stalls before completing. Check drive format, free space, and power, then verify with a small batch and recover safely."
-seo_title: "iPhone Photo Transfer Stuck: Fix Export Stalls to External Drive"
+seo_title: "iPhone Photo Transfer Stuck Before Completion: Diagnose the Stall"
 seo_description: "Troubleshoot an iPhone photo export that starts but stalls before completing. Check drive format, free space, and power, then verify with a small batch and recover safely."
 keywords:
   - "iphone photo transfer stuck"

@@ -1,7 +1,7 @@
 ---
 title: "iPhone Photo Export Hangs at Preparing: Clear the Stall and Start the Copy"
 description: "Stuck on the preparing screen during iPhone photo export to an external drive? Follow these checks to clear the stall and start copying safely."
-seo_title: "iPhone Photo Export Hangs at Preparing: Fix the Stall"
+seo_title: "iPhone Photo Export Hangs at Preparing: Clear the Stall and Start the Copy"
 seo_description: "Stuck on the preparing screen during iPhone photo export to an external drive? Follow these checks to clear the stall and start copying safely."
 keywords:
   - "iphone photo export hangs at preparing"

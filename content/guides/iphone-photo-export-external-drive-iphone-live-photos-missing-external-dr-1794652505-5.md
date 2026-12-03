@@ -1,7 +1,7 @@
 ---
 title: "iPhone Live Photos Missing on External Drive: A Step-by-Step Diagnosis"
 description: "Still images copy but Live Photo videos are missing from your external drive? Follow these checks to diagnose and restore the paired video."
-seo_title: "iPhone Live Photos Missing on External Drive: Fix the Paired Video"
+seo_title: "iPhone Live Photos Missing on External Drive: A Step-by-Step Diagnosis"
 seo_description: "Still images copy but Live Photo videos are missing from your external drive? Follow these checks to diagnose and restore the paired video."
 keywords:
   - "iphone live photos missing external drive"

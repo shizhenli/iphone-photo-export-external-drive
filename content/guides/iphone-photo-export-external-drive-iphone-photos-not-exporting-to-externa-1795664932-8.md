@@ -1,7 +1,7 @@
 ---
 title: "When Your iPhone Photo Export Stalls Before Completion: A Controlled Diagnosis"
 description: "Diagnose why your iPhone photo export to an external drive stops before completion. Step-by-step checks, verification test, and recovery note."
-seo_title: "iPhone Photos Not Exporting to External Drive: Fix the Stall"
+seo_title: "When Your iPhone Photo Export Stalls Before Completion: A Controlled Diagnosis"
 seo_description: "Diagnose why your iPhone photo export to an external drive stops before completion. Step-by-step checks, verification test, and recovery note."
 keywords:
   - "iphone photos not exporting to external drive"

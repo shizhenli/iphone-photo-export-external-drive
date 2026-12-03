@@ -1,7 +1,7 @@
 ---
 title: "iPhone Photo Dates Changed After Export: Diagnose and Restore Capture Dates"
 description: "Troubleshoot iPhone photo dates changing after export to an external drive. Check time zone, metadata, and file system settings to restore correct capture dates."
-seo_title: "Fix iPhone Photo Dates Changed After Export to External Drive"
+seo_title: "iPhone Photo Dates Changed After Export: Diagnose and Restore Capture Dates"
 seo_description: "Troubleshoot iPhone photo dates changing after export to an external drive. Check time zone, metadata, and file system settings to restore correct capture dates."
 keywords:
   - "iphone photo dates changed after export"

@@ -1,7 +1,7 @@
 ---
 title: "iPhone Live Photos Missing on External Drive: Isolate the Paired Video"
 description: "Still images copy but Live Photo videos are missing on your external drive? Run this controlled check to isolate whether the paired video was never exported or hidden by the drive."
-seo_title: "iPhone Live Photos Missing on External Drive: Fix the Paired Video"
+seo_title: "iPhone Live Photos Missing on External Drive: Isolate the Paired Video"
 seo_description: "Still images copy but Live Photo videos are missing on your external drive? Run this controlled check to isolate whether the paired video was never exported or hidden by the drive."
 keywords:
   - "iphone live photos missing external drive"

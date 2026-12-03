@@ -1,7 +1,7 @@
 ---
 title: "Live Photos Not Exporting: Why the Paired Video Goes Missing and How to Restore It"
 description: "Still images copy but Live Photo videos are missing after export. Learn how to diagnose and fix live photos not exporting to an external drive."
-seo_title: "Live Photos Not Exporting: Fix Missing Paired Video on External Drive"
+seo_title: "Live Photos Not Exporting: Why the Paired Video Goes Missing and How to Restore It"
 seo_description: "Still images copy but Live Photo videos are missing after export. Learn how to diagnose and fix live photos not exporting to an external drive."
 keywords:
   - "live photos not exporting"
