@@ -31,8 +31,6 @@ Create a small test folder on the drive. Export five known Live Photos using Fil
 
 Do not delete anything from the iPhone until the test passes. If a partial export exists, move it to a folder named incomplete rather than overwriting it, then re-export the affected range. Keep the originals untouched until the file counts match.
 
-If the counts still disagree,
+If the counts still disagree, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

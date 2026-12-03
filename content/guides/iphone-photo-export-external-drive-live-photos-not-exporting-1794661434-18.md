@@ -31,8 +31,6 @@ Create a small album of five Live Photos and export that album to a new folder o
 
 Do not delete the original library. If the export stopped partway, delete only the incomplete export folder on the drive, then re-export in smaller batches. Keep the iPhone library intact until the copy verifies.
 
-If the test still stalls,
+If the test still stalls, [ask for help](/#consult) with the drive format, cable type, and the batch size that failed.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the drive format, cable type, and the batch size that failed.

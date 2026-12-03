@@ -29,8 +29,6 @@ Export just five Live Photos using the revised setting. On the external drive, c
 
 ## Rollback and recovery note
 
-Before deleting anything from your iPhone, keep the original library intact. If the export is incomplete, delete only the copied files on the external drive and re-export with Keep Originals. For persistent cases where **iphone live photos missing external drive** remains unresolved,
+Before deleting anything from your iPhone, keep the original library intact. If the export is incomplete, delete only the copied files on the external drive and re-export with Keep Originals. For persistent cases where **iphone live photos missing external drive** remains unresolved, [ask for help](/#consult) to review your export log and drive format.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) to review your export log and drive format.

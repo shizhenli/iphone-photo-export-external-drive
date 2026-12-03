@@ -29,8 +29,6 @@ Create a small test folder on the drive from your computer. If that fails, the i
 
 ## Rollback and Recovery
 
-Before reformatting, copy any existing data off the drive. Reformatting erases everything. If you cannot back up, use a different drive for the export. After reformatting to exFAT, retry the export. If the problem persists,
+Before reformatting, copy any existing data off the drive. Reformatting erases everything. If you cannot back up, use a different drive for the export. After reformatting to exFAT, retry the export. If the problem persists, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

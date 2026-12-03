@@ -29,8 +29,6 @@ After the retry, count the files in the destination folder and compare that numb
 
 ## Rollback and Recovery
 
-If the export fails partway, delete the partial folder on the drive before retrying; leftover fragments can confuse the next copy. Do not delete anything from the iPhone until you have verified the destination copy. If the stall persists across cables and smaller batches,
+If the export fails partway, delete the partial folder on the drive before retrying; leftover fragments can confuse the next copy. Do not delete anything from the iPhone until you have verified the destination copy. If the stall persists across cables and smaller batches, [ask for help](/#consult) to diagnose the drive and library state.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) to diagnose the drive and library state.

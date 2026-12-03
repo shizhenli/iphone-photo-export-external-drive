@@ -35,8 +35,6 @@ After these steps, start a new export with a small batch. If the preparing scree
 
 If the export fails partway, do not delete the original photos from your iPhone until you have verified the copies on the drive. Eject the drive safely, reconnect it, and check that the exported files open correctly. If files are missing or corrupted, delete the partial export and start over with a smaller batch.
 
-For personalized assistance,
+For personalized assistance, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

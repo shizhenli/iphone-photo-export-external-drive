@@ -33,8 +33,6 @@ Create a small test folder on the drive and copy 20-30 photos, including one vid
 
 ## Rollback and recovery
 
-Keep the iPhone originals until the copied files open correctly on the drive. If the export stopped midway, delete only the partial destination folder, not the source. Then free space and retry. For a guided diagnosis of your **iphone photo export storage full** stop,
+Keep the iPhone originals until the copied files open correctly on the drive. If the export stopped midway, delete only the partial destination folder, not the source. Then free space and retry. For a guided diagnosis of your **iphone photo export storage full** stop, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ After any fix, export a 50-photo batch to a new folder and confirm the count mat
 
 ## Rollback and Recovery
 
-If the export fails again, don't delete the original photos. Remove the partial folder on the drive and start fresh to avoid duplicates. If the stall persists,
+If the export fails again, don't delete the original photos. Remove the partial folder on the drive and start fresh to avoid duplicates. If the stall persists, [ask for help](/#consult) with your drive format and the step where it stops.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive format and the step where it stops.

@@ -31,8 +31,6 @@ Create a small test album with 10–20 photos and export it to the drive. If tha
 
 If the export stopped midway, do not delete the partial copy yet. Eject the drive safely, reconnect, and try exporting a smaller batch. If the **iphone photo transfer stuck** issue persists, note the exact photo where it stops—that file may be corrupt. You can skip it by exporting in batches.
 
-For personalized diagnosis,
+For personalized diagnosis, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

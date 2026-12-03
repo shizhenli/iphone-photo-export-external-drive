@@ -33,8 +33,6 @@ Export a single Live Photo to a fresh folder. Confirm the still and MOV share a 
 
 ## Rollback and recovery
 
-Do not delete anything from the iPhone until the verification test passes. If a batch is incomplete, delete only the partial export folder on the drive and re-copy from the iPhone; the originals remain untouched. If pairs still fail after a direct retry,
+Do not delete anything from the iPhone until the verification test passes. If a batch is incomplete, delete only the partial export folder on the drive and re-copy from the iPhone; the originals remain untouched. If pairs still fail after a direct retry, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

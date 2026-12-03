@@ -27,8 +27,6 @@ After adjusting the connection, export a test album of 20–30 photos to the dri
 ## Rollback and recovery
 If the export fails again, don't delete the partial copy. Eject the drive safely, restart your iPhone, and reconnect. You can resume by selecting only the remaining photos. If the problem persists, the drive may have bad sectors; run a disk check on a computer.
 
-If **iphone photos not exporting to external drive** still stalls after these steps,
+If **iphone photos not exporting to external drive** still stalls after these steps, [ask for help](/#consult) with your exact stall point and drive format.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your exact stall point and drive format.

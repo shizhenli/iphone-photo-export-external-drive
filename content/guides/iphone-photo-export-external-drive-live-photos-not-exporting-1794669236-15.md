@@ -33,8 +33,6 @@ Export a folder of 50 photos containing at least 10 Live Photos to the drive. Th
 
 ## Rollback and recovery
 
-If the export stalls again, stop it, eject the drive safely, and delete the partial folder on the drive before retrying. Don't overwrite a partial copy. If the stall repeats after these checks,
+If the export stalls again, stop it, eject the drive safely, and delete the partial folder on the drive before retrying. Don't overwrite a partial copy. If the stall repeats after these checks, [ask for help](/#consult) with your drive format and the last file name shown before the stop.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive format and the last file name shown before the stop.

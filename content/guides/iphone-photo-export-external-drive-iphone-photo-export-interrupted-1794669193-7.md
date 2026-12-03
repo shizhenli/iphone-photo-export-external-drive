@@ -31,8 +31,6 @@ Copy a small batch of about 50 photos to a new folder on the drive. If that batc
 
 Do not delete anything from the iPhone until the drive copy is verified. Delete only the partial folder created by the failed attempt, then retry in smaller batches so an **iphone photo export interrupted** again leaves a known checkpoint. Keep the original library intact until the full copy is confirmed.
 
-If the stall repeats after these checks,
+If the stall repeats after these checks, [ask for help](/#consult) with your drive format, free space, and where the copy stopped.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive format, free space, and where the copy stopped.

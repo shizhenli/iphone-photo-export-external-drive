@@ -33,8 +33,6 @@ Export a single known Live Photo to a new folder on the drive. Then check for bo
 
 If you moved files and the videos are missing, do not delete the originals. Re-export from the iPhone using a method that preserves Live Photos, such as exporting via Photos app with "Include Live Photo" enabled. Keep a backup of the original library until you confirm the videos are present.
 
-If these steps do not resolve why **live photos not exporting**,
+If these steps do not resolve why **live photos not exporting**, [ask for help](/#consult) with your export method and drive format.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your export method and drive format.

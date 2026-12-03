@@ -31,8 +31,6 @@ After making changes, test with a small batch: select 10–20 photos and export 
 
 If the export was interrupted, don't delete the partial copy. Instead, create a new folder and re-export only the missing items. Use the Finder's "Skip" option if a file already exists. This prevents overwriting and lets you resume safely. If the drive shows errors, run First Aid (Disk Utility) before retrying.
 
-If **iphone photos not exporting to external drive** persists after these checks, the problem may be a corrupted photo database or a failing drive. For a guided diagnosis,
+If **iphone photos not exporting to external drive** persists after these checks, the problem may be a corrupted photo database or a failing drive. For a guided diagnosis, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

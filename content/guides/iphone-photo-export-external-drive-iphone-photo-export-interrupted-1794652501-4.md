@@ -33,8 +33,6 @@ Copy a small batch of 20 photos to a test folder on the drive, then open each on
 
 ## Rollback Note
 
-If the drive shows errors or the copy fails repeatedly at the same file, stop and back up the partial export to a second drive before reformatting. For guided diagnosis,
+If the drive shows errors or the copy fails repeatedly at the same file, stop and back up the partial export to a second drive before reformatting. For guided diagnosis, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

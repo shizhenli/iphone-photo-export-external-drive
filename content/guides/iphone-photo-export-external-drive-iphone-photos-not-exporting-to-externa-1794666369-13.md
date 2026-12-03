@@ -31,8 +31,6 @@ Create a small test folder with 10–20 photos and export it to the drive. If th
 
 If the export stopped partway, don't delete anything yet. Eject the drive safely, reconnect it, and check which files were copied. You can resume by selecting only the remaining photos. If the drive shows errors, run First Aid (Disk Utility) before retrying.
 
-If the stall persists after these checks,
+If the stall persists after these checks, [ask for help](/#consult) for a guided diagnosis.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) for a guided diagnosis.

@@ -33,8 +33,6 @@ Create a new folder on the drive named test-export. Export 20 mixed items, inclu
 
 If the export stalled, do not delete the source library. Remove only the partial test-export folder, then retry the full export in smaller batches. If the stall repeats at the same item, skip that item and export the rest, then handle it separately.
 
-If these checks do not resolve the stall,
+If these checks do not resolve the stall, [ask for help](/#consult) with the last item copied and the drive format.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the last item copied and the drive format.

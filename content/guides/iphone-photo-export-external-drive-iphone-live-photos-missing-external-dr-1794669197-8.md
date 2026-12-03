@@ -29,8 +29,6 @@ Export one known Live Photo to a new folder on the drive. Eject safely, reconnec
 
 ## Recovery note
 
-Do not delete the original export until the test copy is verified. If the drive shows errors, copy the folder to a second location before retrying. For a guided diagnosis of this exact **iphone live photos missing external drive** failure,
+Do not delete the original export until the test copy is verified. If the drive shows errors, copy the folder to a second location before retrying. For a guided diagnosis of this exact **iphone live photos missing external drive** failure, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

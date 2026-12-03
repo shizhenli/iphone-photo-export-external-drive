@@ -30,8 +30,6 @@ Create a folder with five ordinary photos and one Live Photo. Export that folder
 ## Rollback and recovery
 If the export stopped partway, do not delete the source library. Remove the partial destination folder, remount the drive, and resume from the last completed batch. Keep the original library intact until the full copy verifies.
 
-If the stall repeats at the same item,
+If the stall repeats at the same item, [ask for help](/#consult) with the drive format and the failing file name.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the drive format and the failing file name.

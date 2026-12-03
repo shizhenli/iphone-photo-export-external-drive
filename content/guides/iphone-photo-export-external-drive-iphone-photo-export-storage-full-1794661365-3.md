@@ -35,8 +35,6 @@ Create a small test folder on the drive and export 10 photos. If that succeeds, 
 
 If the export stopped midway, don't delete the original photos from your iPhone. Remove any partial copies from the drive, free space, and restart the export from the beginning of the batch. Keep the iPhone library intact until you confirm the drive copies open correctly.
 
-If the error persists after these checks,
+If the error persists after these checks, [ask for help](/#consult) with your drive format, free space, and exact error text.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive format, free space, and exact error text.

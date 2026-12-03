@@ -27,8 +27,6 @@ Create a small album of 20-30 photos, including one video, and export only that 
 
 ## Recovery note
 
-Before clearing anything, keep the original library intact and do not erase the drive. If you moved partial folders, restore them to their original location to avoid losing an interrupted batch. For a guided diagnosis of your specific **iphone photo export storage full** stop,
+Before clearing anything, keep the original library intact and do not erase the drive. If you moved partial folders, restore them to their original location to avoid losing an interrupted batch. For a guided diagnosis of your specific **iphone photo export storage full** stop, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

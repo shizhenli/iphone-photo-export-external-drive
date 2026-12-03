@@ -35,8 +35,6 @@ Open the new folder and confirm each test photo has both a still and a `.mov` fi
 
 Before retrying a full export, keep the original library intact. Do not delete from the iPhone until you confirm the drive copy is complete. If a partial export left orphaned stills, delete that export folder and start fresh to avoid confusion.
 
-If these checks do not restore the paired video,
+If these checks do not restore the paired video, [ask for help](/#consult) with your export method and a sample filename.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your export method and a sample filename.

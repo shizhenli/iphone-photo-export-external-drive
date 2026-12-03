@@ -31,8 +31,6 @@ Copy just five photos from that timestamp range to a test folder on the drive. I
 
 For missing Live Photos, re-export only the affected date range using Photos' export original command, not a full library copy. Keep the partial folder intact until the new export verifies. If the drive shows errors, copy the partial export to a second drive before reformatting. This reconciliation step prevents losing already-transferred originals.
 
-If the stall repeats at the same file, the source may need repair. For a guided diagnosis of **iPhone Export Interrupted or Live Photos Missing: How to Reconcile**,
+If the stall repeats at the same file, the source may need repair. For a guided diagnosis of **iPhone Export Interrupted or Live Photos Missing: How to Reconcile**, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ Create a small test album with 5–10 photos and export only that album to the d
 
 ## Rollback and Recovery
 
-If the export remains stuck, safely eject the drive and restart your iPhone before trying again. Do not force-delete the Photos app or reformat the drive without backing up any existing data. For persistent cases,
+If the export remains stuck, safely eject the drive and restart your iPhone before trying again. Do not force-delete the Photos app or reformat the drive without backing up any existing data. For persistent cases, [ask for help](/#consult) to get personalized diagnostics.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) to get personalized diagnostics.

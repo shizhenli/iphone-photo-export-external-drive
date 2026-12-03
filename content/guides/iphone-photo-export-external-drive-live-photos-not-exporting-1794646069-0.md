@@ -31,8 +31,6 @@ Create a small album containing five ordinary photos and one Live Photo. Export 
 
 Do not delete anything from the iPhone until you have opened several copied files from the drive and confirmed they play. If an export fails midway, remove the partial folder on the drive before retrying so the next copy starts clean.
 
-If the test still stalls,
+If the test still stalls, [ask for help](/#consult) with the exact item type where progress stops.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the exact item type where progress stops.

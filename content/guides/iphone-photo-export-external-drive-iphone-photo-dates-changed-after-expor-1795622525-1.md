@@ -29,8 +29,6 @@ Copy three photos with known dates to a test folder on the drive. Compare EXIF c
 
 ## Rollback and Recovery
 
-Do not delete the iPhone originals until the test passes. If dates were rewritten on the drive, recopy from the iPhone rather than editing dates manually, which can corrupt EXIF. For help choosing a metadata-safe method,
+Do not delete the iPhone originals until the test passes. If dates were rewritten on the drive, recopy from the iPhone rather than editing dates manually, which can corrupt EXIF. For help choosing a metadata-safe method, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

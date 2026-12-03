@@ -31,8 +31,6 @@ Create a small test folder on the drive from your PC. If that succeeds, try copy
 
 Before reformatting, copy any existing data off the drive. Reformat only after confirming the correct format with the checks above. If the drive was previously used for Time Machine or system backup, do not reformat without backing up.
 
-If these checks do not resolve the **iphone photos external drive format** issue,
+If these checks do not resolve the **iphone photos external drive format** issue, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

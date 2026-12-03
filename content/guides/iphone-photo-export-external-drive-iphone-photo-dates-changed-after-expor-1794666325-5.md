@@ -31,8 +31,6 @@ Export a small batch of 3–5 photos with known dates. After copying, check each
 
 Before making changes, keep a backup of the original photos on your iPhone or iCloud. If the exported files have incorrect dates, you can re-export from the backup after adjusting settings. Do not delete the originals until you've verified the new export.
 
-If dates still change, the **iphone photo dates changed after export** problem may require deeper metadata analysis. For personalized guidance,
+If dates still change, the **iphone photo dates changed after export** problem may require deeper metadata analysis. For personalized guidance, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ Copy a 20-photo test batch to a new folder on the drive. Open several files from
 
 ## Rollback and recovery
 
-Before retrying, delete any partial folders from the failed attempt so you do not mistake incomplete copies for finished ones. Keep the originals on the iPhone until the drive copy is verified. If the stall repeats at the same point,
+Before retrying, delete any partial folders from the failed attempt so you do not mistake incomplete copies for finished ones. Keep the originals on the iPhone until the drive copy is verified. If the stall repeats at the same point, [ask for help](/#consult) with the last file name and drive format.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the last file name and drive format.

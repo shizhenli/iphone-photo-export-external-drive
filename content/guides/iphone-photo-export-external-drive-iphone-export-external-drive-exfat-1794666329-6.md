@@ -31,8 +31,6 @@ Create a new folder on the drive from your computer. If that succeeds, try copyi
 
 If you reformatted the drive, you may have lost existing data. Stop using the drive immediately and attempt recovery with data-recovery software before writing new files. If the write test fails after reformatting, the drive may be failing; consider a different drive.
 
-If these steps don't resolve it,
+If these steps don't resolve it, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

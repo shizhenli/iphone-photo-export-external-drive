@@ -31,8 +31,6 @@ Create a small folder on the drive from the computer, then from the iPhone Files
 
 Before reformatting, copy any existing files off the drive. If you already started an export, delete the partial folder on the drive and re-run the export after the format fix. Do not unplug the drive mid-copy.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ After removing or converting the suspect live photo (duplicate it, then disable 
 
 ## Rollback and recovery
 
-Do not delete anything from the iPhone until the drive copy is verified. If a batch fails, delete only the partial folder on the drive and re-export that batch. Keep the original library intact as your rollback source. For a guided diagnosis,
+Do not delete anything from the iPhone until the drive copy is verified. If a batch fails, delete only the partial folder on the drive and re-export that batch. Keep the original library intact as your rollback source. For a guided diagnosis, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

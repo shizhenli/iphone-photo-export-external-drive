@@ -29,8 +29,6 @@ Disconnect and reconnect the drive, then export a small test batch of 20–30 ph
 
 ## Rollback and recovery
 
-Do not delete the partial export. Rename the incomplete folder as a backup. Then start a fresh export of the remaining photos, or use a card reader to copy in smaller batches. If the **iphone photo transfer stuck** again at the same spot, isolate that file and skip it. For guided help,
+Do not delete the partial export. Rename the incomplete folder as a backup. Then start a fresh export of the remaining photos, or use a card reader to copy in smaller batches. If the **iphone photo transfer stuck** again at the same spot, isolate that file and skip it. For guided help, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

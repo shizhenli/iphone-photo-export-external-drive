@@ -31,8 +31,6 @@ Create a new folder on the drive and copy 100 photos into it. If all 100 arrive 
 
 Do not delete anything from the iPhone until the export verifies. If a partial copy exists, compare folder counts against the iPhone album totals and re-copy only missing items. Keep the original library intact as your rollback.
 
-If the **iphone photo export interrupted** pattern persists after these checks,
+If the **iphone photo export interrupted** pattern persists after these checks, [ask for help](/#consult) with your drive format, free space, and the batch size that failed.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive format, free space, and the batch size that failed.

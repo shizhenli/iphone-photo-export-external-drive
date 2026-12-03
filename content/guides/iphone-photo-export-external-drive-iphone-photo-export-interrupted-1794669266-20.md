@@ -31,8 +31,6 @@ Create a small test folder on the drive and copy 20–30 photos into it. If that
 
 Before deleting anything from the iPhone, open several copied photos on the drive to confirm they are intact. If the export stopped partway, delete only the incomplete folder on the drive, not the iPhone originals, then resume in smaller batches. Keep the iPhone library untouched until the verification copy is confirmed.
 
-If the stall repeats at the same point,
+If the stall repeats at the same point, [ask for help](/#consult) with the drive format, free space, and where the copy stops.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the drive format, free space, and where the copy stops.

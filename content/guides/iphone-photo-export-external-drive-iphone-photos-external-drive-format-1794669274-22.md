@@ -31,8 +31,6 @@ Create a small text file directly on the drive from your computer. If that fails
 
 If you reformatted the drive to exFAT and lost data, stop using it and recover files with recovery software before proceeding. Always back up before changing formats.
 
-If these checks do not resolve the write error,
+If these checks do not resolve the write error, [ask for help](/#consult) for a guided diagnosis.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) for a guided diagnosis.

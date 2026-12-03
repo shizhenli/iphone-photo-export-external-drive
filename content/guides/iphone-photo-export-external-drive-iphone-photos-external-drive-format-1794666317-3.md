@@ -31,8 +31,6 @@ After reformatting to exFAT (back up first), eject safely, reconnect, and export
 
 Reformatting erases the drive. Before changing format, copy existing data elsewhere. If the export was interrupted, do not delete the partial folder; rename it and retry the copy. If the drive still refuses writes after exFAT, the enclosure or cable may be failing; test another cable.
 
-If these steps do not restore write access,
+If these steps do not restore write access, [ask for help](/#consult) with your format and error details.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your format and error details.

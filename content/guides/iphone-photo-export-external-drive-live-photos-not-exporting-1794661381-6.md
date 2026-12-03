@@ -31,8 +31,6 @@ Select one Live Photo on your iPhone, export it to the drive, and immediately ch
 
 If you've already deleted originals from your iPhone after a failed export, do not erase the drive. Use recovery software to scan for .mov files, or re-import from iCloud if synced. Always keep a backup until verification succeeds.
 
-If these steps don't resolve your **live photos not exporting** issue,
+If these steps don't resolve your **live photos not exporting** issue, [ask for help](/#consult) for a guided diagnosis.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) for a guided diagnosis.

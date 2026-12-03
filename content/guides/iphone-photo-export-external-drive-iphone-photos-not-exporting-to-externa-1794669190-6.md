@@ -31,8 +31,6 @@ Create a small test folder on the drive and copy 20–30 photos into it. If that
 
 Before retrying the full export, delete any partial export folder on the drive so you do not mix incomplete and complete files. Keep the original library on the iPhone until the copy finishes and you have opened several exported photos to confirm they are intact.
 
-If the stall persists after these checks,
+If the stall persists after these checks, [ask for help](/#consult) with your drive format and free-space numbers.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive format and free-space numbers.

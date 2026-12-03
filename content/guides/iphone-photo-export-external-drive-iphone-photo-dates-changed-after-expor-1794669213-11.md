@@ -31,8 +31,6 @@ Pick three photos with known dates. Export them again using a method that explic
 
 Before making changes, keep your original iPhone library intact. If you’ve already altered dates on the drive, you can restore them by re-exporting from the iPhone using a metadata-preserving method. Do not delete the originals until you’ve verified the new copies.
 
-If these steps don’t resolve the date shifts,
+If these steps don’t resolve the date shifts, [ask for help](/#consult) with your export method and drive format details.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your export method and drive format details.

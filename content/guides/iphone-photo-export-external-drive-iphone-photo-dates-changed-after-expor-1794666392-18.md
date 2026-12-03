@@ -33,8 +33,6 @@ Re-export one affected photo using a method that preserves metadata, such as the
 
 ## Rollback and recovery
 
-Do not delete the source library. Keep the original iPhone copy until the destination dates are verified. If dates were overwritten, re-export from the iPhone rather than editing timestamps on the drive. For a controlled diagnosis of your specific setup,
+Do not delete the source library. Keep the original iPhone copy until the destination dates are verified. If dates were overwritten, re-export from the iPhone rather than editing timestamps on the drive. For a controlled diagnosis of your specific setup, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ After fixing the issue, copy a small folder of 20–30 photos first. If that com
 
 ## Rollback and recovery
 
-If the export stops again, do not delete the original photos from your iPhone. Eject the drive safely, restart your computer, and resume from the last completed folder. For persistent stalls,
+If the export stops again, do not delete the original photos from your iPhone. Eject the drive safely, restart your computer, and resume from the last completed folder. For persistent stalls, [ask for help](/#consult) to diagnose the specific drive or file system issue.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) to diagnose the specific drive or file system issue.

@@ -35,8 +35,6 @@ Export a small batch, about 20 photos, to a new folder on the drive. If it compl
 
 If you deleted anything from the phone during diagnosis, restore it from Recently Deleted or iCloud before retrying. Keep the original library intact until a full export verifies.
 
-If the stop persists after these checks,
+If the stop persists after these checks, [ask for help](/#consult) with the exact free-space numbers from both devices.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the exact free-space numbers from both devices.

@@ -33,8 +33,6 @@ Export a single known Live Photo to a test folder on the drive. Confirm that bot
 
 ## Rollback and recovery
 
-Do not delete the original library. Re-export the affected items to a new folder rather than overwriting. If the drive was reformatted, restore the previous backup before retrying. For guided diagnosis,
+Do not delete the original library. Re-export the affected items to a new folder rather than overwriting. If the drive was reformatted, restore the previous backup before retrying. For guided diagnosis, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

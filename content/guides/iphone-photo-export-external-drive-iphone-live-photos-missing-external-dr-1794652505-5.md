@@ -31,8 +31,6 @@ Create a new folder on the external drive. Export just five known Live Photos us
 
 Before making further changes, keep your original iPhone library intact. Do not delete anything from the phone until you have verified the external drive copy. If you need to re-export, use a new folder to avoid overwriting existing files.
 
-If these steps don’t resolve your **iphone live photos missing external drive** issue,
+If these steps don’t resolve your **iphone live photos missing external drive** issue, [ask for help](/#consult) for a guided diagnosis.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) for a guided diagnosis.

@@ -29,8 +29,6 @@ Create a small album of 20 photos, including one Live Photo, and export only tha
 
 ## Rollback and recovery
 
-Do not delete anything from the iPhone until you have verified the copied files open on the drive. If an export is interrupted, delete the partial folder on the drive before retrying so duplicate or corrupt files do not accumulate. If the **iphone photo transfer stuck** behavior persists after these checks,
+Do not delete anything from the iPhone until you have verified the copied files open on the drive. If an export is interrupted, delete the partial folder on the drive before retrying so duplicate or corrupt files do not accumulate. If the **iphone photo transfer stuck** behavior persists after these checks, [ask for help](/#consult) with the exact photo count where it stops.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the exact photo count where it stops.

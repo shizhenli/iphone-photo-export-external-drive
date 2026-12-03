@@ -29,8 +29,6 @@ Create a new folder on the drive. Export three known Live Photos using the Files
 
 ## Rollback and recovery
 
-Before retrying, do not delete the original photos from your iPhone. If you used a third-party tool, revert to the default Files app export. If the drive shows .MOV files but they are zero bytes, the copy was interrupted; reformat the drive and recopy. For persistent **iphone live photos missing external drive** cases,
+Before retrying, do not delete the original photos from your iPhone. If you used a third-party tool, revert to the default Files app export. If the drive shows .MOV files but they are zero bytes, the copy was interrupted; reformat the drive and recopy. For persistent **iphone live photos missing external drive** cases, [ask for help](/#consult) with your drive format and export steps.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive format and export steps.

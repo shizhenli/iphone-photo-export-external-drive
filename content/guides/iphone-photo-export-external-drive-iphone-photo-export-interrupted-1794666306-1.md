@@ -31,8 +31,6 @@ Create a small test folder on the drive and copy 20–30 photos into it. If that
 
 If the export stopped midway, do not delete the partial copy. Instead, note which albums or date ranges already transferred, then resume from the next batch. If the drive shows errors, eject it safely, reconnect, and run First Aid in Disk Utility on a Mac if available. Avoid reformatting until you have confirmed the drive is not failing.
 
-If these checks do not resolve the stall,
+If these checks do not resolve the stall, [ask for help](/#consult) with your drive model and the point where the export stops.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive model and the point where the export stops.

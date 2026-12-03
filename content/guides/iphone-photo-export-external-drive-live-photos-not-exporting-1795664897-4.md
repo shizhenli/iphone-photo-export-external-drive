@@ -31,8 +31,6 @@ Create a new folder on the external drive named test-export. Export 50 photos, i
 
 If the export fails partway, don't delete anything from the iPhone. Delete the partial export folder on the drive to avoid confusion, then retry after fixing the cause. If the drive shows errors, run First Aid in Disk Utility before another attempt.
 
-If these steps don't resolve the stall,
+If these steps don't resolve the stall, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

@@ -6,6 +6,7 @@ seo_description: "Troubleshoot the 'format not writable' error when exporting iP
 keywords:
   - "iphone export external drive exfat"
 date: 2026-11-28T22:07:32+08:00
+lastmod: 2026-11-29T21:23:08+08:00
 publishDate: 2026-11-28T22:07:32+08:00
 draft: false
 categories:

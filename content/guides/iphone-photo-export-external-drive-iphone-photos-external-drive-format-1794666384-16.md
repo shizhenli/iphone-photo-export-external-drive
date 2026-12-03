@@ -30,8 +30,6 @@ Create a folder named test-export on the drive. Export five photos from iPhone t
 ## Rollback and recovery
 Before reformatting, copy any existing data off the drive. If you reformat to exFAT, all current contents are erased. Keep a backup of the original iPhone library until the test export succeeds. If the drive still refuses writes after reformatting, the issue may be hardware or cable related; try another cable or port before concluding.
 
-If these checks leave you stuck,
+If these checks leave you stuck, [ask for help](/#consult) with your Disk Management screenshot and the exact error message.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your Disk Management screenshot and the exact error message.

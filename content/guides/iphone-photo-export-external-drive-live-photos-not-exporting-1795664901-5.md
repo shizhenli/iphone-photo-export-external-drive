@@ -27,8 +27,6 @@ Export just one Live Photo using the Files method above. Then connect the drive 
 ## Rollback and recovery
 If you already deleted the originals from your iPhone after export, do not erase the drive. Reconnect the iPhone and re-export the missing Live Photos to a new folder on the drive. If the originals are gone, restore from iCloud or a backup before attempting another export.
 
-If **live photos not exporting** persists after these steps,
+If **live photos not exporting** persists after these steps, [ask for help](/#consult) for a controlled diagnosis.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) for a controlled diagnosis.

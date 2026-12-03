@@ -29,8 +29,6 @@ Copy a single test photo with a known date to a new folder on the drive. Compare
 
 ## Rollback and recovery
 
-Do not delete the original iPhone library until you confirm the destination dates are correct. If dates are already wrong, keep the source files intact and re-copy affected photos after fixing the export method. For persistent metadata loss,
+Do not delete the original iPhone library until you confirm the destination dates are correct. If dates are already wrong, keep the source files intact and re-copy affected photos after fixing the export method. For persistent metadata loss, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

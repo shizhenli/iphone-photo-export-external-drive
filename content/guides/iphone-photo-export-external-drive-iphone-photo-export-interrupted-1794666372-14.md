@@ -29,8 +29,6 @@ Create a small test folder on the drive and export 20–30 photos from the same 
 
 ## Rollback and recovery
 
-Before resuming, do not delete the partial copy. Rename the destination folder to keep it as a reference, then start a fresh export of only the remaining items. If the export stalls again at the same file, exclude that item and export it separately. For a controlled diagnosis of your specific stall point,
+Before resuming, do not delete the partial copy. Rename the destination folder to keep it as a reference, then start a fresh export of only the remaining items. If the export stalls again at the same file, exclude that item and export it separately. For a controlled diagnosis of your specific stall point, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

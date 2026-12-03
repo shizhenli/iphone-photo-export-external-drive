@@ -33,8 +33,6 @@ Export a single Live Photo from your iPhone to the external drive using the same
 
 ## Rollback and recovery
 
-If you reformatted the drive, restore from a backup. If the export was interrupted, delete the partial export and start over with a stable connection. For personalized help,
+If you reformatted the drive, restore from a backup. If the export was interrupted, delete the partial export and start over with a stable connection. For personalized help, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

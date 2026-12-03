@@ -27,8 +27,6 @@ Create a new folder on the external drive. Export 20–30 photos, including one 
 ## Rollback and recovery
 Before retrying the full export, delete the partial folder on the external drive so you do not mix incomplete and complete files. Keep the original library on the iPhone until the full export finishes.
 
-If the export still stops before completion,
+If the export still stops before completion, [ask for help](/#consult) with the last file name and drive format. This is a common case of **iphone photos not exporting to external drive**, and a controlled diagnosis will pinpoint the exact file or setting.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with the last file name and drive format. This is a common case of **iphone photos not exporting to external drive**, and a controlled diagnosis will pinpoint the exact file or setting.

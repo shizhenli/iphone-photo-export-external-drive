@@ -31,8 +31,6 @@ Create a small text file on your PC and drag it to the drive. If it copies succe
 
 If you reformatted the drive and lost data, stop using it immediately. Use data recovery software to attempt retrieval. If the drive was previously working and you changed permissions, revert them to the original state. Always keep a backup before making changes.
 
-If these steps don't resolve the issue,
+If these steps don't resolve the issue, [ask for help](/#consult) for a guided diagnosis.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) for a guided diagnosis.

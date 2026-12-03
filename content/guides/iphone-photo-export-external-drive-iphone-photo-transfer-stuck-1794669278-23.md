@@ -29,8 +29,6 @@ Export a small album of 20 photos to a fresh folder on the same drive. If that c
 
 ## Rollback and Recovery
 
-Do not delete anything from the iPhone until the export verifies. If a partial copy exists, keep it and resume into a new folder rather than overwriting; this preserves files already transferred. For a guided diagnosis of your specific setup,
+Do not delete anything from the iPhone until the export verifies. If a partial copy exists, keep it and resume into a new folder rather than overwriting; this preserves files already transferred. For a guided diagnosis of your specific setup, [ask for help](/#consult).
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult).

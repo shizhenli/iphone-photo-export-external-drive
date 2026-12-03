@@ -27,8 +27,6 @@ Pick one Live Photo you can identify on the iPhone. Export just that single item
 
 Before retrying, do not delete anything from the iPhone. Keep the original library intact. If the drive copy is incomplete, remove only the partial export folder and recopy the affected items individually. If the drive format is the issue, back up existing files first, then reformat only after confirming you have a second copy.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult) with your drive format and export method ready.
 
 ![A laptop showing an iPhone photo export folder and file count](/images/service-detail-960.webp "iPhone photo export verification on a laptop")
-
-[Ask for help](/#consult) with your drive format and export method ready.
